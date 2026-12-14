@@ -1,0 +1,13 @@
+{
+  "name": "hospitality-os",
+  "private": true,
+  "version": "0.1.0",
+  "workspaces": ["apps/*"],
+  "scripts": {
+    "dev": "npm run dev --workspace @hospitality-os/web",
+    "build": "npm run build --workspace @hospitality-os/web"
+  },
+  "engines": {
+    "node": ">=20.9.0"
+  }
+}
